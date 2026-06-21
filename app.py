@@ -123,3 +123,4 @@ with gr.Blocks(title="NoteWizard™ — AI Study Guide Generator") as demo:
 
 if __name__ == "__main__":
     demo.launch()
+# tweak
